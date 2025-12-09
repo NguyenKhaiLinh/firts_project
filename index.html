@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/home.css">
+    <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <div id="brand">
+                <div id="box">
+                    <div class="container-1">
+                        <span class="icon-1"><i class="fa fa-search"></i></span>
+                        <input type="search" id="search" placeholder="Từ khóa tìm sản phẩm..." />
+                    </div>
+                </div>
+                <div id="logo">
+                    <a href="index.html"><img src="image/imageslogo.jpg" alt="Logo"></a>
+                </div>
+                <div id="user-shopping">
+                    <div class="container-2">
+                        <a href="login.html"><span class="icon-2"><i class="fa fa-user" aria-hidden="true"></i></span></a>
+                        <span class="icon-3"><i>|</i></span>
+                        <span class="icon-3"><i class="fa fa-shopping-cart"></i></span>
+                    </div>
+                </div>
+            </div>
+            <div id="menu">
+                <nav>
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#">TRANG CHỦ</a></li>
+                        <li class="nav-item">
+                            <a href="fashion.html">SẢN PHẨM</a>
+                            <ul class="dropdown">
+                                <li><a href="t-shirt.html"> ÁO PHÔNG </a></li>
+                                <li><a href="polo-shirt.html"> ÁO POLO </a></li>
+                                <li><a href="shirt.html"> ÁO SƠ MI </a></li>
+                                <li><a href="trousers.html"> QUẦN JEAN & ÂU </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="contact.html"> LIÊN HỆ </a></li>
+                        <li class="nav-item"><a href="introduce.html"> GIỚI THIỆU</a></li>
+                        <li class="nav-item"><a href="news.html"> TIN TỨC </a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div id="content">
+            <div id="slide">
+                <img src="image/background.jpg" id="background-image">
+                <div class="store-name">
+                    <p class="store-text">S T O R E</p>
+                    <h1>LK LUXURY</h1>
+                    <button onclick="launchStore()">Giới thiệu</button>
+                </div>
+                
+            </div>
+           
+            <section id="product-all">
+                <script>
+                    for(i = 0; i <=7; i++){
+                    var product = arr_product[i];
+                    var name = product.name;
+                    var price = product.price;
+                    var image = product.image;
+                    document.write(`
+                    <div class="product" onmouseover="show(this)" onmouseout="hide(this)">
+                        <img src="${image}" class="image">
+                        <div class="product-info">
+                            <P class="product-name">${name}</P>
+                            <p class="product-price">${price}</p>
+                        </div>
+                        <div class="product-icons" id="icons">
+                        <a class="icon"><i class="fa-solid fa-heart" onclick="like(event)" class="icon"></i></a>
+                        <a href="#" class="icon"><i class="fa-solid fa-plus"></i></a>
+                        <a href="#" class="icon"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <a href="#" class="icon"><i class="fa-solid fa-right-left"></i></a>
+                        </div>
+                    </div>`);
+                function show(element) {
+                    element.querySelector('.product-icons').style.display = 'block';
+                }
+        
+                function hide(element) {
+                    element.querySelector('.product-icons').style.display = 'none';
+                }
+                function like(event) {
+                    var element = event.target;
+                    if (element.classList.contains('fa-heart')) {
+                        element.classList.remove('fa-heart');
+                        element.classList.add('fa-thumbs-up');
+                    } else {
+                        element.classList.remove('fa-thumbs-up');
+                        element.classList.add('fa-heart');
+                    }
+                }
+                }
+                </script>
+            </section>
+            <div id="new-arrivals">
+                <h1>
+                    SẢN PHẨM MỚI
+                </h1>
+            </div>
+            <section id="product-all">
+                <script>
+                    for(i = 7; i <= 15; i++){
+                    var product = arr_product[i];
+                    var name = product.name;
+                    var price = product.price;
+                    var image = product.image;
+                    document.write(`
+                    <div class="product" onmouseover="show(this)" onmouseout="hide(this)">
+                        <img src="${image}" class="image">
+                        <div class="product-info">
+                            <P class="product-name">${name}</P>
+                            <p class="product-price">${price}</p>
+                        </div>
+                        <div class="product-icons" id="icons">
+                        <a href="#" class="icon"><i class="fa-solid fa-plus"></i></a>
+                        <a href="#" class="icon"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <a href="#" class="icon"><i class="fa-solid fa-heart"></i></a>
+                        <a href="#" class="icon"><i class="fa-solid fa-right-left"></i></a>
+                        </div>
+                    </div>`);
+                function show(element) {
+                    element.querySelector('.product-icons').style.display = 'block';
+                }
+        
+                function hide(element) {
+                    element.querySelector('.product-icons').style.display = 'none';
+                }
+                }
+                </script>
+            </section>
+            
+        </div>
+        <div id="footer">
+            <div class="container-2">
+                <div class="contact-1">
+                    <div class="logo">
+                        <img src="image/imageslogo.jpg" alt="logo">
+                    </div>
+                    <div class="contact-info">
+                        <p><span class="icon-4">📞</span> 0911 763 465 <span
+                                class="icon-4">✉️</span>linhnkpc08529@gmail.com</p>
+                    </div>
+                    <div class="branch-info">
+                        <h2>CHI NHÁNH TRUNG TÂM</h2>
+                        <p>Địa chỉ: Ninh Kiều, Cần Thơ</p>
+                        <p>Hotline: 0911 763 465</p>
+                    </div>
+                </div>
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d96051.53621267725!2d105.7254880204384!3d9.972243391264488!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31a08906415c355f%3A0x416815a99ebd841e!2zVHLGsOG7nW5nIENhbyDEkeG6s25nIEZQVCBQb2x5dGVjaG5pYw!5e0!3m2!1svi!2s!4v1717089457539!5m2!1svi!2s"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <hr width="80%" size="2px" align="center" color="white">
+            <div class="container-3">
+                <div class="luxury"><a href="#">© 2025 LK LUXURY</a></div>
+                <div class="links">
+                    <a href="#">TERMS</a>
+                    <a href="#">PRIVACY</a>
+                    <a href="#">COOKIES</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

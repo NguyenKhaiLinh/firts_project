@@ -1,0 +1,565 @@
+
+#wrapper{
+    width: 90%;
+    margin: 0px auto;
+}
+#header{
+    background-color: #000;
+
+}
+#brand{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+}
+#menu{
+    overflow: hidden;
+    /* height: 500px; */
+}
+.navbar {
+    background-color: #000;
+}
+
+.nav-list {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-item a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.nav-item a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+.dropdown {
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    min-width: 140px;
+    position: absolute;
+    display: none;
+    list-style: none;
+    margin-left: -20px;
+}
+#menu .navbar .nav-list .nav-item > .dropdown{
+    display: none;
+    position: relative;
+}
+.dropdown a {
+    background-color: #2b303b;
+    color: #ddd;
+    padding: 12px 16px;
+    text-decoration: none;
+    text-align: left;
+    margin-left: -20px;
+}
+
+.dropdown a:hover {
+    background-color: #ddd;
+}
+
+.nav-item:hover .dropdown {
+    display: block;
+}
+#box{
+    margin-left: 10%;
+}
+.container-1{
+    width: 300px;
+    vertical-align: middle;
+    white-space: nowrap;
+    position: relative;
+}
+.container-1 input#search{
+    width: 180px;
+    height: 30px;
+    background: #2b303b;
+    border: none;
+    font-size: 10pt;
+    color: #63717f;
+    border-radius: 10px;
+    padding-right: 20px;
+    -webkit-transition: background .55s ease;
+    -moz-transition: background .55s ease;
+    -ms-transition: background .55s ease;
+    -o-transition: background .55s ease;
+    transition: background .55s ease;
+}
+.container-1 input#search::-webkit-input-placeholder {
+    color: #65737e;
+}
+.container-1 input#search:-moz-placeholder {
+    color: #65737e;  
+}
+.container-1 input#search::-moz-placeholder {
+    color: #65737e;  
+}
+.container-1 input#search:-ms-input-placeholder {  
+    color: #65737e;  
+}
+.container-1 .icon-1{
+    position: absolute;
+    top: 50%;
+    margin-left: 160px;
+    margin-top: -9px;
+    z-index: 1;
+    color: #4f5b66;
+}
+.container-1 input#search:hover, .container-1 input#search:focus, .container-1 input#search:active{
+    outline:none;
+    background: #ffffff;
+}
+#user-shopping{
+    display: flex;
+    margin-left: 30%;
+}
+.icon-2{
+    font-size: 24px;
+    color: #ffffff;
+}
+.icon-3{
+    font-size: 24px;
+    color: #ffffff;  
+}
+#logo{
+    display: flex;
+}
+#logo img{
+    height: 150px;
+    margin-left: 100%;
+}
+#slide {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+#slide img{
+    width: 100%;
+}
+.store-name {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.store-name h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+.store-name button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.product-icons1 {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.product-icons1 i {
+    font-size: 2em;
+    color: white;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 50%;
+}
+#bestseller h1{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-bottom: 5%;
+}
+ #product-all{
+     display: grid;
+     grid-template-columns: 25% 25% 25% 25%;
+     margin: auto;
+ }
+ .product{
+     position: relative;
+     text-align: center;
+ }
+ .product .image{
+     width: 80%;
+     transition: filter 0.3s;
+ }
+ .product-info{
+     font-size: 13px;
+     width: 90%;
+ 
+ }
+ .icon {
+     background-color: rgba(0, 0, 0, 0.7);
+     color: #fff;
+     padding: 10px;
+     border-radius: 50%;
+     text-decoration: none;
+     justify-content: center;
+     align-items: center;
+     transition: background-color 0.3s;
+ }
+ 
+ .icon:hover {
+     transform: scale(1.1);
+     transition: all .3s ease;
+     background-color: rgba(0, 0, 0, 1);
+ }
+ .product-icons {
+     display: none;
+     width: 80%;
+     transition: opacity 0.3s;
+ }
+ 
+ .product .product-icons {
+     position: absolute;
+     top: 40%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     gap: 10px;
+ }
+ 
+.product .image:hover{
+    transform: scale(1.1);
+    transition: all .3s ease;
+}
+.product-info .product-name:hover{
+    transform: scale(1.1);
+    transition: all .3s ease;
+}
+.product-info .product-price:hover{
+    transform: scale(1.1);
+    transition: all .3s ease;
+}
+.product:hover img {
+    filter: blur(1px);
+}
+#new-arrivals h1{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-bottom: 5%;
+}
+
+
+.contact-item img {
+    width: 40px;
+    margin-bottom: 10px;
+}
+
+.contact-item h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.contact-item p {
+    font-size: 14px;
+    color: #555;
+}
+#footer{
+    background-color: #000;
+}
+.logo {
+    margin-left: 7%;
+}
+
+.logo img {
+    max-width: 300px;
+}
+.container-2{
+    display: flex;
+}
+.contact-1{
+    margin-left: 5%;
+    flex-basis: 50%;
+}
+.map iframe{
+    margin-top: 20%;
+    height: 300px;
+    width: 300px;
+    flex-basis: 50%;
+    
+}
+.contact-info {
+    margin-left: 9%;
+    color: #ffffff;
+}
+
+.contact-info .icon-4 {
+    margin: 0 5px;
+}
+
+.branch-info {
+    margin-left: 10%;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.container-3 {
+    display: flex;
+    margin-left: 10%;
+    justify-items: center;
+}
+
+.luxury a {
+    display: flex;
+    color: #ffffff;
+    text-decoration: none;
+    list-style: none;
+}
+.social-media{
+    display: flex;
+    font-size: 20px;
+    margin-left: 28%;
+}
+.social-media a i{
+    color: #ffffff;
+    margin: 0 2px;
+}
+.links{
+    margin-left: 50%;
+}
+.links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+.product:hover .product-icons {
+    opacity: 1;
+}
+.product-form{
+    display: grid;
+    grid-template-columns: 40% 60%;
+}
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main-image {
+    width: 300px;
+    /* height: auto; */
+}
+.thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.thumbnail {
+    width: 50px;
+    height: auto;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+.thumbnail.selected {
+    border-color: #000;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+}
+.modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    /* max-width: 500px; */
+    margin: auto;
+}
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+/* .product-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+} */
+.size-options button, .quantity button {
+    margin: 5px;
+}
+/* .product-form{
+    display: flex;
+} */
+ .infoBrandStatus{
+    display: flex;
+ }
+ .brand-info a {
+    list-style: none;
+    text-decoration: none;
+ }
+ .highlight{
+    color: red;
+    font-weight: bold;
+    
+}
+.highlight a{
+    list-style: none;
+    text-decoration: none;
+    color: red;
+}
+.product-brand{
+    margin-right: 10px;
+    list-style: none;
+}
+.product-status{
+    margin-left: 10px;
+}
+.size-options{
+    display: flex;
+    align-items: center;
+}
+.size-options span{
+    margin-right: 10px;
+    font-size: 16px;
+}
+.size-button {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ccc;
+    background-color: white;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 30px;
+    
+}
+.size-button.active {
+    background-color: black;
+    color: white;
+}
+.quantity input{
+    width: 50px;
+    height: 30px;
+    font-size: 16px;
+}
+.quantity{
+    font-size: 16px;
+    padding: 12px 0px;
+}
+.add-to-cart{
+    height: 40px;
+    font-size: 16px;
+    margin-left: 70px;
+}
+.size-button.active {
+    background-color: black; /* Màu nền khi được chọn */
+    color: #fff; /* Màu chữ khi được chọn */
+}
+.error { color: red; }
+
+#bestseller {
+    overflow: hidden; /* Đảm bảo rằng phần chữ di chuyển không vượt quá khung chứa */
+    position: relative;
+    width: 100%;
+    height: 100px; /* Điều chỉnh chiều cao theo nhu cầu */
+    margin: 40px 0;
+}
+
+
+
+@keyframes marquee {
+    0% {
+        transform: translateX(-100%); /* Bắt đầu từ bên phải ngoài khung */
+    }
+    100% {
+        transform: translateX(100%); /* Di chuyển đến bên trái ngoài khung */
+    }
+}
+
+.twisted-letters {
+    /* font-size: 3em; Điều chỉnh kích thước chữ theo nhu cầu */
+    color: white; /* Màu chữ */
+    /* margin: 0; */
+    padding: 10px; /* Padding để tạo khoảng cách bên trong */
+    position: relative; /* Để sử dụng transform */
+    /* display: inline-block; Đảm bảo chữ không bị chia dòng */
+    text-align: center;
+    font-weight: bold; /* Thêm độ đậm cho chữ */
+    overflow: hidden; /* Ẩn các phần tử bên ngoài */
+    perspective: 1000px; /* Thêm chiều sâu 3D */
+}
+
+.twisted-letters span {
+    display: inline-block; /* Để các chữ cái có thể được xoay */
+    color: white; /* Màu chữ trắng */
+    transform-style: preserve-3d; /* Giữ nguyên hiệu ứng 3D */
+    animation: twist 1.5s infinite; /* Thêm hiệu ứng xoắn động */
+}
+
+/* Tạo hiệu ứng xoắn động liên tục */
+@keyframes twist {
+    0% {
+        transform: rotateX(0deg) rotateY(0deg);
+    }
+    25% {
+        transform: rotateX(45deg) rotateY(0deg);
+    }
+    50% {
+        transform: rotateX(0deg) rotateY(45deg);
+    }
+    75% {
+        transform: rotateX(-45deg) rotateY(0deg);
+    }
+    100% {
+        transform: rotateX(0deg) rotateY(-45deg);
+    }
+}
+
+/* Gradient màu cho chữ nếu cần */
+.twisted-letters span:nth-child(even) {
+    background: linear-gradient(135deg, #ffffff, #cccccc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; /* Hiệu ứng gradient cho chữ */
+}
